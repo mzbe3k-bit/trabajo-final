@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Perfil</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <h1>Editar Perfil</h1>
+
+    <label>Nome de Usuário</label>
+    <input type="text" id="novoNome">
+
+    <br><br>
+
+    <label>Foto de Perfil</label>
+    <input type="file" id="fotoPerfil" accept="image/*">
+
+    <br><br>
+
+    <label>Imagem de Capa</label>
+    <input type="file" id="imagemCapa" accept="image/*">
+
+    <br><br>
+
+    <button onclick="salvarPerfil()">
+        Salvar Alterações
+    </button>
+
+    <button onclick="window.location.href='perfil.html'">
+        Voltar
+    </button>
+
+    <script src="js/script.js"></script>
+
+    
+
+    
+</body>
+</html>

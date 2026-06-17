@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+    <header>
+       <b>Lumeliber</b>
+    </header>
+
+    <main>
+        <h2>Livros em destaque</h2>
+
+        <div class="livro">
+            <img src="domcas.webp" class="livro-img">
+            <h3>Dom Casmurro</h3>
+
+            <a href="livro.html">
+            <button>
+                Ler livro
+            </button>
+            </a>
+          
+            
+        </div>
+        
+        <div class="livro">
+            <img src="oa memosa.jpg" class="livro-img">
+            <h3>Memórias Póstumas</h3>
+        <a href="livro1.html">
+            <button>
+                Ler livro
+            </button>
+        </a>
+            
+        </div>
+
+        <div class="livro">
+            <img src="ocortas.webp" class="livro-img">
+            <h3>O Cortiço</h3>
+        <a href="livro2.html">
+            <button>
+                Ler livro
+            </button>
+        </a>
+            
+        </div>
+    </main>
+
+
+    <button onclick="window.location.href='busca.html'">
+    Buscar Livros
+</button>
+
+<button onclick="window.location.href='perfil.html'">
+    Perfil
+</button>
+
+<button onclick="window.location.href='config.html'">
+    Configurações
+</button>
+
+<script>
+
+if (sessionStorage.getItem("logado") !== "true") {
+    window.location.href = "login.html";
+}
+
+</script>
+    
+</body>
+</html>

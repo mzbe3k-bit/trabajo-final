@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliações</title>
+</head>
+<body>
+    
+
+
+<div class="container">
+
+<h2>Avaliar Livro</h2>
+
+<select id="nota">
+    <option value="5">★★★★★</option>
+    <option value="4">★★★★</option>
+    <option value="3">★★★</option>
+    <option value="2">★★</option>
+    <option value="1">★</option>
+</select>
+
+<textarea id="comentario" placeholder="Escreva seu comentário"></textarea>
+
+<button onclick="enviarAvaliacaoLivro()">Enviar</button>
+
+<h3>Comentários</h3>
+<div id="listaAvaliacoes"></div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

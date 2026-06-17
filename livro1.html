@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memórias Póstumas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="livro-container">
+
+<h1>Memórias Póstumas de Brás Cubas</h1>
+
+<p><strong>Autor:</strong> Machado de Assis</p>
+
+<p>
+Narrativa inovadora do defunto-autor Brás Cubas, com crítica social
+e ironia sobre a elite brasileira do século XIX.
+</p>
+
+<button onclick="adicionarFavorito('Memórias Póstumas de Brás Cubas')">
+    Adicionar aos Favoritos
+</button>
+
+<button onclick="window.location.href='avaliacao.html'">
+    Avaliar Livro
+</button>
+
+<button onclick="window.location.href='busca.html'">
+    Voltar para Busca
+</button>
+
+</div>
+
+<script src="js/script.js"></script>
+
+<script>
+localStorage.setItem("livroSelecionado", "Memórias Póstumas de Brás Cubas");
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>Perfil</h1>
+
+    <p>Usuário: admin</p>
+
+    <!-- editar perfil -->
+ <div class="capafoto">
+   <img id="capaPerfil" class="capa">
+    <img id="fotoUsuario" class="fotoPerfil">
+    <h2 id="nomeUsuario">admin</h2>
+</div>
+
+<h3>Favoritos</h3>
+
+    <ul id="listaFavoritos">
+    </ul>
+
+    <script src="js/script.js"></script>
+
+    <script>
+    carregarPerfil();
+    </script>
+
+ <div class="botaoperfil">
+<button onclick="window.location.href='editarperfil.html'">
+    Editar Perfil
+</button>
+
+    <button onclick="window.location.href= 'conquista.html'">
+        Conquistas
+    </button>
+
+    <button onclick="window.location.href='home.html'">
+    Voltar
+    </button>
+</div>
+
+    
+
+</body>
+</html>

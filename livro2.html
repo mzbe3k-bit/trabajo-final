@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Cortiço</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="livro-container">
+
+<h1>O Cortiço</h1>
+
+<p><strong>Autor:</strong> Aluísio Azevedo</p>
+
+<p>
+Romance naturalista sobre desigualdade social e vida em cortiço no Rio de Janeiro.
+</p>
+
+<button onclick="adicionarFavorito('O Cortiço')">
+    Adicionar aos Favoritos
+</button>
+
+<button onclick="window.location.href='avaliacao.html'">
+    Avaliar Livro
+</button>
+
+<button onclick="window.location.href='busca.html'">
+    Voltar
+</button>
+
+</div>
+
+<script src="js/script.js"></script>
+
+<script>
+localStorage.setItem("livroSelecionado", "O Cortiço");
+</script>
+
+</body>
+</html>

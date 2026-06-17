@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Casmurro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="livro-container">
+
+<h1>Dom Casmurro</h1>
+
+<p><strong>Autor:</strong> Machado de Assis</p>
+
+<p>
+Romance clássico da literatura brasileira que explora memória,
+ciúme e ambiguidade narrativa.
+</p>
+
+<button onclick="adicionarFavorito('Dom Casmurro')">
+    Adicionar aos Favoritos
+</button>
+
+<button onclick="window.location.href='avaliacao.html'">
+    Avaliar Livro
+</button>
+
+<button onclick="window.location.href='busca.html'">
+    Voltar para Busca
+</button>
+
+</div>
+
+<script src="js/script.js"></script>
+
+<script>
+localStorage.setItem("livroSelecionado", "Dom Casmurro");
+</script>
+
+</body>
+</html>
